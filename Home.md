@@ -1,0 +1,25 @@
+# Developer Area
+
+## Roadmap
+
+The following items are only indicative. If a new feature not included below proves to have a higher priority the roadmap will be updated.
+
+### Improve PEP8 compliance
+
+Although most of the code was written taking into account PEP8, there are still some portions that need revision.
+
+### Possibility of removing data saving
+
+For didatic purpose, most of the time there is no need of saving data into files. At the moment there is no option and .txt files are always saved.
+
+### Update built-in database
+
+The built-in database is poor and strange. Some materials must be removed and others added.
+
+### Debian integration
+
+To spread out the use of heatrapy one needs to integrate the package into debian unstable, testing and stable.
+
+### Study the integration of 2D and 3D models
+
+The use of 2D and 3D models is usefull in some systems. Hence, one needs to study in which cases the implementation of these models fit the present code architecture.
