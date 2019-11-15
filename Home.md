@@ -20,6 +20,10 @@ The built-in database is poor and strange. Some materials must be removed and ot
 
 To spread out the use of heatrapy one needs to integrate the package into debian unstable, testing and stable.
 
+### Improve exceptions
+
+At the moment the ValueError is generic. One needs to split this exception and revise the whole code.
+
 ### Study the integration of 2D and 3D models
 
 The use of 2D and 3D models is usefull in some systems. Hence, one needs to study in which cases the implementation of these models fit the present code architecture.
