@@ -10,7 +10,7 @@ Although most of the code was written taking into account PEP8, there are still 
 
 ### Possibility of removing data saving
 
-For didatic purpose, most of the time there is no need of saving data into files. At the moment there is no option and .txt files are always saved.
+For didatic purpose most of the time there is no need of saving data into files. At the moment there is no option and .txt files are always saved.
 
 ### Update built-in database
 
