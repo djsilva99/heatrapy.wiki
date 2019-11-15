@@ -4,6 +4,14 @@
 
 The following items are only indicative. If a new feature not included below proves to have a higher priority the roadmap will be updated.
 
+### Simplify systems code
+
+The two coded systems contain more than one thousand lines. Some code is repeated. Modify code to reduce the size.
+
+### Verbose for compute methods
+
+One needs to allow to see the progress of a computed system, for SingleObject and SystemObjects.
+
 ### Improve PEP8 compliance
 
 Although most of the code was written taking into account PEP8, there are still some portions that need revision.
