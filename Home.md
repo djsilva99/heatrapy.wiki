@@ -4,13 +4,9 @@
 
 The following items are only indicative. If a new feature not included below proves to have a higher priority the roadmap will be updated.
 
-### Simplify systems code
-
-The two coded systems contain more than one thousand lines. Some code is repeated. Modify code to reduce the size.
-
 ### Update built-in database
 
-The built-in database is poor and strange. Some materials must be removed and others added.
+The built-in database is poor. Some materials must be added.
 
 ### Debian integration
 
@@ -20,11 +16,11 @@ To spread out the use of heatrapy one needs to integrate the package into debian
 
 At the moment the ValueError is generic. One needs to split this exception and revise the whole code.
 
+## DONE
+
 ### Study the integration of 2D and 3D models
 
 The use of 2D and 3D models is usefull in some systems. Hence, one needs to study in which cases the implementation of these models fit the present code architecture.
-
-## DONE
 
 ### Improve PEP8 compliance
 
